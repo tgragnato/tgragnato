@@ -36,6 +36,17 @@ jobs:
         env:
           JEKYLL_ENV: staging
 
+      - name: Run static tests
+        run: bundle exec ruby -Itest -e 'Dir["test/**/*_test.rb"].sort.each { |file| require_relative file }'
+        env:
+          SITE_BASEURL: ${{ steps.pages.outputs.base_path }}
+
+      - name: Run static audit
+        if: ${{ !cancelled() }}
+        run: bundle exec ruby test/audit.rb
+        env:
+          SITE_BASEURL: ${{ steps.pages.outputs.base_path }}
+
   commit-lint:
     name: Commits linter
     runs-on: ubuntu-latest
