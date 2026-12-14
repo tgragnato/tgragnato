@@ -7,6 +7,7 @@ layout: compress
     {% include head.html %}
     <body>
         {% include header.html %}
+        <main>
         <section class="slideshow">
 {% for image in page.images %}
           <figure class="slideshow-item{% if forloop.first %} is-active{% endif %}">
@@ -28,6 +29,7 @@ layout: compress
             {% include language-switcher.html %}
             {{ content }}
         </section>
+        </main>
         {% include footer.html %}
     </body>
 </html>
