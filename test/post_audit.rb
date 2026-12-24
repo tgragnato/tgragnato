@@ -3,6 +3,7 @@
 require "date"
 require "kramdown"
 require "kramdown-parser-gfm"
+require_relative "../_plugins/escape_preformatted_html"
 require_relative "site"
 
 class PostAudit
@@ -49,7 +50,8 @@ class PostAudit
       add.call("Missing front matter field: #{field}") unless present
     end
 
-    markdown = Kramdown::Document.new(source[front_matter.end(0)..], input: "GFM", syntax_highlighter: nil)
+    content = PreformattedHtml.escape(source[front_matter.end(0)..])
+    markdown = Kramdown::Document.new(content, input: "GFM", syntax_highlighter: nil)
     markdown.warnings.each { |warning| add.call("Markdown parsing warning: #{warning}") }
     document = Nokogiri::HTML5.fragment(markdown.to_html, max_tree_depth: -1)
     check_images(document, data, add)

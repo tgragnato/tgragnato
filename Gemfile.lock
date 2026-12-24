@@ -16,11 +16,7 @@ GEM
     ffi (1.17.4)
     ffi (1.17.4-aarch64-linux-gnu)
     ffi (1.17.4-aarch64-linux-musl)
-    ffi (1.17.4-arm-linux-gnu)
-    ffi (1.17.4-arm-linux-musl)
     ffi (1.17.4-arm64-darwin)
-    ffi (1.17.4-x86-linux-gnu)
-    ffi (1.17.4-x86-linux-musl)
     ffi (1.17.4-x86_64-darwin)
     ffi (1.17.4-x86_64-linux-gnu)
     ffi (1.17.4-x86_64-linux-musl)
@@ -32,10 +28,6 @@ GEM
     google-protobuf (4.37.1-aarch64-linux-musl)
       rake (~> 13.3)
     google-protobuf (4.37.1-arm64-darwin)
-      rake (~> 13.3)
-    google-protobuf (4.37.1-x86-linux-gnu)
-      rake (~> 13.3)
-    google-protobuf (4.37.1-x86-linux-musl)
       rake (~> 13.3)
     google-protobuf (4.37.1-x86_64-darwin)
       rake (~> 13.3)
@@ -81,20 +73,16 @@ GEM
       rb-inotify (~> 0.9, >= 0.9.10)
     logger (1.7.0)
     mercenary (0.4.0)
-    mini_portile2 (2.8.9)
+    minify_html (0.18.1-aarch64-linux)
+    minify_html (0.18.1-arm64-darwin)
+    minify_html (0.18.1-x86_64-darwin)
+    minify_html (0.18.1-x86_64-linux)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
-    nokogiri (1.19.7)
-      mini_portile2 (~> 2.8.2)
-      racc (~> 1.4)
     nokogiri (1.19.7-aarch64-linux-gnu)
       racc (~> 1.4)
     nokogiri (1.19.7-aarch64-linux-musl)
-      racc (~> 1.4)
-    nokogiri (1.19.7-arm-linux-gnu)
-      racc (~> 1.4)
-    nokogiri (1.19.7-arm-linux-musl)
       racc (~> 1.4)
     nokogiri (1.19.7-arm64-darwin)
       racc (~> 1.4)
@@ -109,8 +97,6 @@ GEM
     prism (2.3.0)
     prism (2.3.0-aarch64-linux-gnu)
     prism (2.3.0-aarch64-linux-musl)
-    prism (2.3.0-arm-linux-gnu)
-    prism (2.3.0-arm-linux-musl)
     prism (2.3.0-arm64-darwin)
     prism (2.3.0-x86_64-darwin)
     prism (2.3.0-x86_64-linux-gnu)
@@ -127,23 +113,13 @@ GEM
     sass-embedded (1.109.0)
       google-protobuf (~> 4.31)
       rake (~> 13.3)
-    sass-embedded (1.109.0-aarch64-linux-android)
-      google-protobuf (~> 4.31)
     sass-embedded (1.109.0-aarch64-linux-gnu)
       google-protobuf (~> 4.31)
     sass-embedded (1.109.0-aarch64-linux-musl)
       google-protobuf (~> 4.31)
-    sass-embedded (1.109.0-arm-linux-androideabi)
-      google-protobuf (~> 4.31)
-    sass-embedded (1.109.0-arm-linux-gnueabihf)
-      google-protobuf (~> 4.31)
-    sass-embedded (1.109.0-arm-linux-musleabihf)
-      google-protobuf (~> 4.31)
     sass-embedded (1.109.0-arm64-darwin)
       google-protobuf (~> 4.31)
     sass-embedded (1.109.0-x86_64-darwin)
-      google-protobuf (~> 4.31)
-    sass-embedded (1.109.0-x86_64-linux-android)
       google-protobuf (~> 4.31)
     sass-embedded (1.109.0-x86_64-linux-gnu)
       google-protobuf (~> 4.31)
@@ -156,27 +132,18 @@ GEM
 
 PLATFORMS
   aarch64-linux
-  aarch64-linux-android
   aarch64-linux-gnu
   aarch64-linux-musl
-  arm-linux-androideabi
-  arm-linux-gnueabihf
-  arm-linux-musleabihf
   arm64-darwin
-  ruby
-  x86-linux
-  x86-linux-android
-  x86-linux-gnu
-  x86-linux-musl
   x86_64-darwin
   x86_64-linux
-  x86_64-linux-android
   x86_64-linux-gnu
   x86_64-linux-musl
 
 DEPENDENCIES
   bigdecimal
   jekyll (~> 4.3)
+  minify_html (~> 0.18)
   minitest (~> 6.1)
   nokogiri (~> 1.18)
 
