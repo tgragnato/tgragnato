@@ -8,5 +8,5 @@ gem "minify_html", "~> 0.18"
 
 group :test do
   gem "minitest", "~> 6.1"
-  gem "nokogiri", "~> 1.19"
+  gem "nokogiri", "~> 1.20"
 end
