@@ -4,8 +4,8 @@ sitemap: false
 
 @charset "utf-8";
 
-@import 'variables';
-@import 'base';
-@import 'layout';
-@import 'content';
-@import 'syntax';
+@use 'variables' as *;
+@use 'base';
+@use 'layout';
+@use 'content';
+@use 'syntax';
